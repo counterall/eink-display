@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-11-30T06:38:39.227Z",
+  "generatedAt": "2026-12-01T06:39:50.071Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 15736,
-      "weeklyStars": 1370
+      "stars": 15931,
+      "weeklyStars": 1258
     },
     {
       "rank": 2,
@@ -21,8 +21,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14485,
-      "weeklyStars": 2387
+      "stars": 14977,
+      "weeklyStars": 2555
     },
     {
       "rank": 3,
@@ -31,8 +31,8 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 11817,
-      "weeklyStars": 1662
+      "stars": 12097,
+      "weeklyStars": 1547
     },
     {
       "rank": 4,
@@ -41,8 +41,8 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 5344,
-      "weeklyStars": 2065
+      "stars": 5739,
+      "weeklyStars": 2264
     },
     {
       "rank": 5,
@@ -51,8 +51,8 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57316,
-      "weeklyStars": 1958
+      "stars": 57546,
+      "weeklyStars": 1889
     }
   ]
 }
