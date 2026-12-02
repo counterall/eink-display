@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-01T06:39:50.071Z",
+  "generatedAt": "2026-12-02T06:38:40.184Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 30551,
-      "dailyStars": 1516
+      "stars": 32087,
+      "dailyStars": 1587
     },
     {
       "rank": 2,
@@ -21,8 +21,8 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 331055,
-      "dailyStars": 911
+      "stars": 330782,
+      "dailyStars": 1022
     },
     {
       "rank": 3,
@@ -31,8 +31,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 69001,
-      "dailyStars": 723
+      "stars": 69584,
+      "dailyStars": 618
     },
     {
       "rank": 4,
@@ -41,8 +41,8 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 73882,
-      "dailyStars": 681
+      "stars": 74441,
+      "dailyStars": 699
     },
     {
       "rank": 5,
@@ -51,8 +51,8 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20693,
-      "dailyStars": 247
+      "stars": 20915,
+      "dailyStars": 228
     }
   ]
 }
