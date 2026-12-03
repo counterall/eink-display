@@ -58,8 +58,8 @@ export const CAROUSEL_TEXT = {
 };
 
 export const WORKDAY_TEXT = {
-  zh: { title: '工作时间', until: '离下班还有', toGo: '后下班', worked: '已工作', rest: '下班啦 好好休息！', weekend: '周末啦 不用上班！', start: '开始工作' },
-  en: { title: 'Work hours', until: 'Off work in', toGo: 'to go', worked: 'worked', rest: 'Work is over. Enjoy your rest!', weekend: 'It’s the weekend. No work today!', start: 'Start work' },
+  zh: { title: '工作时间', until: '离下班还有', toGo: '后下班', worked: '已工作', rest: '下班啦 好好休息！', weekend: '周末啦 不用上班！', start: '开始工作', changeStart: '修改开始时间' },
+  en: { title: 'Work hours', until: 'Off work in', toGo: 'to go', worked: 'worked', rest: 'Work is over. Enjoy your rest!', weekend: 'It’s the weekend. No work today!', start: 'Start work', changeStart: 'Change start' },
 };
 
 export const THEME_TEXT = {
@@ -68,6 +68,6 @@ export const THEME_TEXT = {
 };
 
 export const BREAK_TEXT = {
-  zh: { title: 'Take a break', notification: 'Take a break ☕', duration: '休息时间', minutesSuffix: '分钟', later: '下次吧', start: '开始吧', resting: '继续休息', close: '关闭', progress: '已休息时间', welcome: '新的一天开始啦 注意休息呀' },
-  en: { title: 'Take a break', notification: 'Take a break ☕', duration: 'Break length', minutesSuffix: ' min', later: 'Maybe later', start: 'Let’s go', resting: 'Keep resting', close: 'Close', progress: 'Break elapsed', welcome: 'A new day begins. Remember to take breaks!' },
+  zh: { title: 'Take a break', notification: 'Take a break ☕', duration: '休息时间', minutesSuffix: '分钟', later: '下次吧', start: '开始吧', resting: '继续休息', close: '关闭', progress: '已休息时间', welcome: '新的一天开始啦 注意休息呀', startAt: '开始时间', hour: '小时', minute: '分钟', begin: '开始', changeTitle: '修改开始时间', save: '确定' },
+  en: { title: 'Take a break', notification: 'Take a break ☕', duration: 'Break length', minutesSuffix: ' min', later: 'Maybe later', start: 'Let’s go', resting: 'Keep resting', close: 'Close', progress: 'Break elapsed', welcome: 'A new day begins. Remember to take breaks!', startAt: 'Start time', hour: 'Hour', minute: 'Minute', begin: 'Start', changeTitle: 'Change start time', save: 'Save' },
 };

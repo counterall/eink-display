@@ -6,7 +6,7 @@ import { WORKDAY_TEXT, pick } from './i18n';
 
 // The work-session tile beside the second city: label, then (while working) a static
 // 8-hour bar with start / worked / end under it and the countdown with "to go" after it.
-export default function WorkdayBlock({ city, now, language, startedAt = null, onStart, clockStyle = 'classic' }) {
+export default function WorkdayBlock({ city, now, language, startedAt = null, onStart, onChangeStart, clockStyle = 'classic' }) {
   const t = pick(WORKDAY_TEXT, language);
   const state = workdayState(city, now, startedAt);
   const label = <span className="eyebrow work-meta">{t.title} · {cityName(city, language)}</span>;
@@ -24,7 +24,8 @@ export default function WorkdayBlock({ city, now, language, startedAt = null, on
   // Plain percentage width, redrawn on the minute tick.
   const width = `${Math.round(progress.fraction * 10000) / 100}%`;
   return <section className="workday-block clock-tile" aria-label={t.title}>
-    {label}
+    {/* Issue #39: the running session's start can be moved to an earlier picked time. */}
+    <div className="work-head">{label}<button type="button" className="work-change" onClick={onChangeStart}>{t.changeStart}</button></div>
     <div className="work-progress">
       <div className="work-bar" aria-hidden="true"><div className="work-bar-fill" style={{ width }} /></div>
       <div className="work-bar-labels"><span>{at(startedAt)}</span><span className="work-worked">{t.worked} {workedText(progress.minutes)}</span><span>{at(workEndAt(startedAt))}</span></div>

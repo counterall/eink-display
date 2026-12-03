@@ -18,7 +18,7 @@ import Settings from './Settings';
 import BreakDialog from './BreakDialog';
 import useBreakReminder from './useBreakReminder';
 import useClosingPill from './useClosingPill';
-import { normalizeWorkState, workStartAt } from './workday';
+import { clampStart, normalizeWorkState } from './workday';
 
 export const SETTINGS_KEY = 'kindle-settings-v1';
 export const WORK_KEY = 'kindle-work-v1';
@@ -103,13 +103,25 @@ export default function App() {
   const { entries, status } = useWeather(settings.primary, settings.secondary, now);
   const t = pick(APP_TEXT, settings.language);
   const primary = cityById(settings.primary), secondary = cityById(settings.secondary);
-  // The work session starts when "Start work" is pressed and lasts 8 hours.
+  // The work session lasts 8 hours from a start time picked in the dialog that "Start work" opens
+  // (issue #39): now or earlier today. "Change start" reopens the picker while it runs.
   const [work, setWork] = useState(() => normalizeWorkState(readStored(WORK_KEY)));
   useEffect(() => { writeStored(WORK_KEY, work); }, [work]);
-  const [welcome, setWelcome] = useState(false);
-  // Refresh the minute clock too: a stale `now` would predate the new session.
-  const startWork = () => { const clicked = new Date(); setNow(clicked); setWork({ startedAt: workStartAt(clicked.getTime()) }); setWelcome(true); };
+  // The start dialog: null, or { change, initial } with the time it opens on (epoch ms).
+  const [startDialog, setStartDialog] = useState(null);
+  const welcome = startDialog !== null;
+  // Refresh the minute clock too: the picker's range ends at `now`.
+  const openStartDialog = (change) => { const clicked = new Date(); setNow(clicked); setStartDialog({ change, initial: change ? work.startedAt : clicked.getTime() }); };
   const breakReminder = useBreakReminder(settings.breakReminder, work.startedAt, now, { enabled: settings.breakNotification, title: pick(BREAK_TEXT, settings.language).notification });
+  // The range is checked again here: the dialog may have stayed open while the clock moved on.
+  const confirmStart = (picked) => {
+    const confirmed = new Date();
+    const startedAt = clampStart(primary, picked, confirmed.getTime());
+    setNow(confirmed);
+    setWork({ startedAt });
+    breakReminder.restartFrom(startedAt);
+    setStartDialog(null);
+  };
   const breakMode = welcome ? 'welcome' : breakReminder.mode;
   const { open: breakOpen, blocking: breakBlocking, pausing: breakPausing } = breakLayers(breakMode, showSettings);
   // A top pill (prompt or countdown) slides away after it is closed (issue #37). Settings hiding it
@@ -184,7 +196,7 @@ export default function App() {
               <span className="second-date">{sameDay ? t.today : <><span>{dateKey(secondaryDate).slice(0, 4)}</span><span>{dateKey(secondaryDate).slice(5)}</span></>}</span>
             </div>
           </div>
-          <WorkdayBlock city={primary} now={now} language={settings.language} startedAt={work.startedAt} onStart={startWork} clockStyle={settings.clockStyle} />
+          <WorkdayBlock city={primary} now={now} language={settings.language} startedAt={work.startedAt} onStart={() => openStartDialog(false)} onChangeStart={() => openStartDialog(true)} clockStyle={settings.clockStyle} />
         </div>
         <footer className="clock-footer">
           <div className="actions">
@@ -198,7 +210,8 @@ export default function App() {
     </div>
     {!showSettings && !breakBlocking && <DisplayModeToggle theme={settings.theme} language={settings.language} onToggle={() => setSettings(toggleTheme)} />}
     {showSettings && <Settings settings={settings} setSettings={setSettings} close={(options) => { setShowSettings(false); if (options && options.breakNow) breakReminder.openNow(); }} viewport={viewport} t={t} />}
-    {breakOpen ? <BreakDialog mode={breakMode} endsAt={breakReminder.endsAt} duration={breakReminder.duration} clockStyle={settings.clockStyle} language={settings.language} onDismiss={() => { if (welcome) setWelcome(false); breakReminder.dismiss(); }} onStart={breakReminder.start} />
+    {breakOpen ? <BreakDialog mode={breakMode} endsAt={breakReminder.endsAt} duration={breakReminder.duration} clockStyle={settings.clockStyle} language={settings.language} picker={welcome ? { city: primary, now, change: startDialog.change, initial: startDialog.initial } : null} onConfirm={confirmStart}
+      onDismiss={() => { if (welcome) setStartDialog(null); else breakReminder.dismiss(); }} onStart={breakReminder.start} />
       : closing && <BreakDialog closing mode={closing.mode} endsAt={closing.endsAt} duration={closing.duration} clockStyle={settings.clockStyle} language={settings.language} onDismiss={() => {}} onStart={() => {}} onClosed={closingPill.finish} />}
   </main>;
 }

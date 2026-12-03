@@ -3,7 +3,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import App, { SETTINGS_KEY, WORK_KEY } from './App';
 import BreakDialog from './BreakDialog';
 import { BREAK_KEY, notifyDueBreak } from './useBreakReminder';
-import { breakDue, elapsedPercent, nextBreakAt, normalizeBreakState, pendingDueAt, formatRemaining, nextRemainingSecondDelay, shouldNotifyBreak } from './breaks';
+import { breakAnchor, breakDue, elapsedPercent, nextBreakAt, normalizeBreakState, pendingDueAt, formatRemaining, nextRemainingSecondDelay, shouldNotifyBreak } from './breaks';
 
 const ms = (iso) => new Date(iso).getTime();
 
@@ -239,12 +239,10 @@ describe('break dialog', () => {
     expect(markup).toContain('style="width:47.5%"');
     expect(render({ mode: 'prompt' })).not.toContain('progressbar');
   });
-  it('greets a new work day with only a close button', () => {
+  it('greets a new work day with a close button (the start picker is tested below)', () => {
     const markup = render({ mode: 'welcome' });
     expect(markup).toContain('新的一天开始啦 注意休息呀');
     expect(markup).toContain('class="break-close"');
-    expect(markup.match(/<button/g)).toHaveLength(1);
-    expect(markup).not.toContain('<select');
     expect(markup).not.toContain('progressbar');
   });
   it('is localized in English', () => {
@@ -306,5 +304,66 @@ describe('break reminder in the app', () => {
   it('does not prompt after the eight-hour session is over', () => {
     vi.setSystemTime(new Date('2026-11-06T16:30:00Z')); // 18:30, session ended 18:00
     expect(renderApp({ breakReminder: true })).not.toContain('break-panel');
+  });
+});
+
+describe('reminders follow a picked start time (issue #39)', () => {
+  const start = ms('2026-11-06T07:10:00Z'); // 09:10 Helsinki
+  it('is due one hour after the picked start when that is still ahead', () => {
+    const closedAt = breakAnchor(start, ms('2026-11-06T07:40:00Z')); // confirmed at 09:40
+    expect(closedAt).toBe(start);
+    expect(nextBreakAt(start, closedAt)).toBe(ms('2026-11-06T08:10:00Z'));
+  });
+  it('waits for the next whole hour counted from the start once start + 1h has passed', () => {
+    const closedAt = breakAnchor(start, ms('2026-11-06T09:30:00Z')); // confirmed at 11:30
+    expect(nextBreakAt(start, closedAt)).toBe(ms('2026-11-06T10:10:00Z')); // 12:10
+    expect(breakDue(start, closedAt, ms('2026-11-06T09:30:00Z'))).toBe(false);
+    expect(breakDue(start, closedAt, ms('2026-11-06T10:10:00Z'))).toBe(true);
+  });
+  it('treats an exact hour as passed', () => {
+    expect(nextBreakAt(start, breakAnchor(start, ms('2026-11-06T08:10:00Z')))).toBe(ms('2026-11-06T09:10:00Z'));
+  });
+});
+
+describe('start time dialog (issue #39)', () => {
+  const helsinki = { id: 'helsinki', zh: '赫尔辛基', en: 'Helsinki', zone: 'Europe/Helsinki' };
+  const now = new Date('2026-11-06T08:23:40Z'); // 10:23 Helsinki
+  const dialog = (props = {}) => renderToStaticMarkup(<BreakDialog mode="welcome" language="zh" onDismiss={() => {}} onStart={() => {}} onConfirm={() => {}} picker={{ city: helsinki, now, initial: now.getTime(), change: false }} {...props} />);
+  it('combines the new-day welcome with hour and minute selects defaulting to now (rounded down to 5 minutes)', () => {
+    const markup = dialog();
+    expect(markup).toContain('新的一天开始啦 注意休息呀');
+    expect(markup).toContain('开始时间');
+    expect(markup).toMatch(/<select[^>]*aria-label="小时"/);
+    expect(markup).toMatch(/<select[^>]*aria-label="分钟"/);
+    expect(markup).toContain('<option value="10" selected="">10</option>');
+    expect(markup).toContain('<option value="20" selected="">20</option>');
+    expect(markup).toContain('class="filled-button"');
+    expect(markup).toContain('>开始</button>');
+    expect(markup).toContain('class="break-close"');
+    expect(markup).toContain('aria-modal="true"');
+  });
+  it('offers only times from now − 7h59m up to now', () => {
+    const markup = dialog();
+    expect(markup).toContain('<option value="2">02</option>');
+    expect(markup).not.toContain('<option value="1">');
+    expect(markup).not.toContain('<option value="11">');
+    // Minutes of the current hour stop at now.
+    expect(markup).not.toContain('<option value="25">');
+    expect(markup.match(/<option value="\d+"( selected="")?>\d\d<\/option>/g)).toHaveLength(9 + 5);
+  });
+  it('opens with the running session start when changing it', () => {
+    const markup = dialog({ picker: { city: helsinki, now, initial: new Date('2026-11-06T06:15Z').getTime(), change: true } });
+    expect(markup).toContain('修改开始时间');
+    expect(markup).not.toContain('新的一天开始啦');
+    expect(markup).toContain('<option value="8" selected="">08</option>');
+    expect(markup).toContain('<option value="15" selected="">15</option>');
+    expect(markup).toContain('>确定</button>');
+  });
+  it('is localized in English', () => {
+    const markup = dialog({ language: 'en' });
+    expect(markup).toContain('A new day begins. Remember to take breaks!');
+    expect(markup).toContain('Start time');
+    expect(markup).toContain('>Start</button>');
+    expect(dialog({ language: 'en', picker: { city: helsinki, now, initial: now.getTime(), change: true } })).toContain('Change start time');
   });
 });

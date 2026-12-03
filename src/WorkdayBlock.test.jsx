@@ -68,3 +68,19 @@ describe('workday tile', () => {
     expect(render('2026-11-07T10:00Z', null, 'en')).toContain('It’s the weekend. No work today!');
   });
 });
+
+describe('Change start link (issue #39)', () => {
+  it('shows a small "Change start" link only while a session is running', () => {
+    expect(render('2026-11-06T11:30Z')).toContain('<button type="button" class="work-change">修改开始时间</button>');
+    expect(render('2026-11-06T11:30Z', started, 'en')).toContain('>Change start</button>');
+    expect(render('2026-11-06T06:00Z', null)).not.toContain('work-change');
+    expect(render('2026-11-06T16:00Z')).not.toContain('work-change');
+    expect(render('2026-11-07T10:00Z', null)).not.toContain('work-change');
+  });
+  it('recalculates end, countdown and bar from an earlier start', () => {
+    const markup = render('2026-11-06T11:30Z', new Date('2026-11-06T06:15Z').getTime()); // 08:15 → 16:15
+    expect(markup).toContain('<span>08:15</span><span class="work-worked">已工作 5:15</span><span>16:15</span>');
+    expect(markup).toContain('aria-label="离下班还有 02:45"');
+    expect(markup).toContain('style="width:65.63%"');
+  });
+});
