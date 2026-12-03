@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { cityById } from './model';
-import { normalizeWorkState, workActive, workdayState, workEndAt, workProgress, workStartAt, workedText } from './workday';
+import { clampStart, normalizeWorkState, startOptions, startRange, workActive, workdayState, workEndAt, workProgress, workStartAt, workedText } from './workday';
 
 const helsinki = cityById('helsinki');
 const ms = (iso) => new Date(iso).getTime();
@@ -81,5 +81,50 @@ describe('eight-hour progress bar', () => {
     expect(workedText(90)).toBe('1:30');
     expect(workedText(479)).toBe('7:59');
     expect(workedText(480)).toBe('8:00');
+  });
+});
+
+describe('start time picker (issue #39)', () => {
+  // Helsinki is UTC+2 in November: 10:23:40 local.
+  const now = ms('2026-11-06T08:23:40Z');
+  it('offers 5-minute steps from now − 7h59m up to now, in the primary city time', () => {
+    const range = startRange(helsinki, now);
+    expect(range.midnight).toBe(ms('2026-11-05T22:00:00Z'));
+    expect(range.min).toBe(2 * 60 + 25); // 02:24:40 → first step 02:25
+    expect(range.max).toBe(10 * 60 + 20); // 10:23 → 10:20
+  });
+  it('never goes back before today 00:00 in the primary city', () => {
+    const early = startRange(helsinki, ms('2026-11-06T01:12:00Z')); // 03:12 Helsinki
+    expect(early.min).toBe(0);
+    expect(early.max).toBe(3 * 60 + 10);
+    expect(startRange(cityById('xian'), ms('2026-11-06T01:12:00Z'))).toMatchObject({ midnight: ms('2026-11-05T16:00:00Z'), min: 60 + 15, max: 9 * 60 + 10 });
+    const justAfterMidnight = startRange(helsinki, ms('2026-11-05T22:03:00Z'));
+    expect(justAfterMidnight).toMatchObject({ min: 0, max: 0 });
+  });
+  it('keeps the window under 8 hours when now − 7h59m falls exactly on a step', () => {
+    const range = startRange(helsinki, ms('2026-11-06T08:24:00Z')); // 10:24 → 02:25 allowed
+    expect(range.min).toBe(2 * 60 + 25);
+    expect(workActive(range.midnight + range.min * 60000, ms('2026-11-06T08:24:00Z'))).toBe(true);
+  });
+  it('lists only the hours and minutes inside the range', () => {
+    const range = startRange(helsinki, now);
+    const first = startOptions(range, 2 * 60 + 25);
+    expect(first.hours).toEqual([2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    expect(first.minutes).toEqual([25, 30, 35, 40, 45, 50, 55]);
+    expect(startOptions(range, 5 * 60).minutes).toEqual([0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]);
+    expect(startOptions(range, 10 * 60 + 20).minutes).toEqual([0, 5, 10, 15, 20]);
+  });
+  it('clamps a picked time into the range checked at the moment Start is pressed', () => {
+    const picked = ms('2026-11-06T00:25:00Z'); // 02:25 Helsinki, in range at 10:23
+    expect(clampStart(helsinki, picked, now)).toBe(picked);
+    // The dialog stayed open until 10:31: 02:25 is now more than 7h59m ago → 02:35.
+    expect(clampStart(helsinki, picked, ms('2026-11-06T08:31:10Z'))).toBe(ms('2026-11-06T00:35:00Z'));
+    // A time in the future (or off the grid) comes back to the latest step.
+    expect(clampStart(helsinki, ms('2026-11-06T09:00:00Z'), now)).toBe(ms('2026-11-06T08:20:00Z'));
+    expect(clampStart(helsinki, ms('2026-11-06T06:07:30Z'), now)).toBe(ms('2026-11-06T06:05:00Z'));
+    // Opened before midnight, confirmed after it: today 00:00 is the earliest.
+    expect(clampStart(helsinki, ms('2026-11-05T21:55:00Z'), ms('2026-11-05T22:01:00Z'))).toBe(ms('2026-11-05T22:00:00Z'));
+    // The default (now) is the latest step.
+    expect(clampStart(helsinki, now, now)).toBe(ms('2026-11-06T08:20:00Z'));
   });
 });

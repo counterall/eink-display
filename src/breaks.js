@@ -13,6 +13,13 @@ export function nextBreakAt(startedAt, closedAt) {
   return due < workEndAt(startedAt) ? due : null;
 }
 
+// Where the hourly loop restarts when work starts at (or is changed to) `startMs` (issue #39):
+// the last whole hour counted from the start that is not after `nowMs`. Stored as `closedAt`, it
+// makes the next reminder start + 1h if that is still ahead, otherwise the next start + n·1h.
+export function breakAnchor(startMs, nowMs) {
+  return startMs + Math.max(0, Math.floor((nowMs - startMs) / BREAK_INTERVAL_MS)) * BREAK_INTERVAL_MS;
+}
+
 // Once due, the reminder stays due until handled, so a laptop or tablet that
 // slept through it still shows it after waking, but never outside the running
 // work session.

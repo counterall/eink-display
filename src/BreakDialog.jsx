@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Coffee, X } from 'lucide-react';
 import { BREAK_DURATIONS, elapsedPercent, formatRemaining, nextRemainingSecondDelay } from './breaks';
 import { BREAK_TEXT, pick } from './i18n';
+import { pad } from './model';
+import { clampStart, startOptions, startRange } from './workday';
 import TimeDigits from './TimeDigits';
 import FlipClock from './FlipClock';
 
@@ -38,9 +40,39 @@ function RestingTimer({ endsAt, duration, clockStyle, t }) {
   </div>;
 }
 
+// Issue #39: hour and minute selects for the work session's start, in the primary city's time,
+// limited to the allowed range (see startRange). The pick is kept as epoch ms and shown clamped
+// to the range of the current minute clock; App clamps it again when it is confirmed.
+function StartPicker({ picker, selectRef, onConfirm, t }) {
+  const [picked, setPicked] = useState(picker.initial);
+  const nowMs = picker.now.getTime();
+  const range = startRange(picker.city, nowMs);
+  const value = clampStart(picker.city, picked, nowMs);
+  const minute = (value - range.midnight) / 60000;
+  const options = startOptions(range, minute);
+  const pickMinute = (next) => setPicked(range.midnight + next * 60000);
+  return <>
+    <div className="start-picker" role="group" aria-labelledby="start-picker-label">
+      <span id="start-picker-label" className="start-picker-label">{t.startAt}</span>
+      <span className="start-picker-fields">
+        <select ref={selectRef} aria-label={t.hour} value={Math.floor(minute / 60)} onChange={(event) => pickMinute(Number(event.target.value) * 60 + minute % 60)}>
+          {options.hours.map((hour) => <option key={hour} value={hour}>{pad(hour)}</option>)}
+        </select>
+        <span className="start-picker-colon" aria-hidden="true">:</span>
+        <select aria-label={t.minute} value={minute % 60} onChange={(event) => pickMinute(minute - minute % 60 + Number(event.target.value))}>
+          {options.minutes.map((step) => <option key={step} value={step}>{pad(step)}</option>)}
+        </select>
+      </span>
+    </div>
+    <div className="break-actions">
+      <button type="button" className="filled-button" onClick={() => onConfirm(value)}>{picker.change ? t.save : t.begin}</button>
+    </div>
+  </>;
+}
+
 // `closing` (issue #37): the pill is sliding away after it was closed. The break logic has already
 // run, so it takes no more input, and `onClosed` unmounts it when the slide-out ends.
-export default function BreakDialog({ mode, endsAt = null, duration = null, clockStyle = 'classic', language, closing = false, onDismiss: dismiss, onStart: start, onClosed }) {
+export default function BreakDialog({ mode, endsAt = null, duration = null, clockStyle = 'classic', language, closing = false, picker = null, onConfirm = () => {}, onDismiss: dismiss, onStart: start, onClosed }) {
   // A key press on a still-focused button of the sliding-away pill must not act a second time.
   const onDismiss = () => { if (!closing) dismiss(); };
   const onStart = (minutes) => { if (!closing) start(minutes); };
@@ -68,7 +100,8 @@ export default function BreakDialog({ mode, endsAt = null, duration = null, cloc
       {...(mode === 'running' ? { 'aria-modal': 'false', 'aria-label': t.resting } : { 'aria-modal': pill ? 'false' : 'true', 'aria-labelledby': 'break-title' })}>
       <button ref={mode === 'welcome' ? closeRef : undefined} type="button" className="break-close" aria-label={t.close} title={t.close} onClick={onDismiss}><X strokeWidth={1.8} aria-hidden="true" /></button>
       {mode === 'welcome' ? <div className="break-running break-welcome">
-        <h2 id="break-title" className="break-caption">{t.welcome}</h2>
+        <h2 id="break-title" className="break-caption">{picker && picker.change ? t.changeTitle : t.welcome}</h2>
+        {picker && <StartPicker picker={picker} selectRef={first} onConfirm={onConfirm} t={t} />}
       </div> : mode === 'prompt' ? <>
         <h2 id="break-title" className="break-pill-title">{t.title} <Coffee className="break-icon" strokeWidth={1.8} aria-hidden="true" /></h2>
         <div className="break-prompt-controls">

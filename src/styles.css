@@ -55,8 +55,13 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px dashe
 .second-date > span { display: block; line-height: 1.25; }
 .workday-block { display: flex; flex-direction: column; padding-left: 1.1em; border-left: 1px solid var(--rule); }
 .work-progress { margin-top: .5em; }
-.work-bar { height: .55em; border: 1px solid var(--rule); background: var(--card); overflow: hidden; }
-.work-bar-fill { height: 100%; background: var(--strong); }
+/* Pill ends like the break progress bar (issue #39). */
+.work-bar { height: .55em; border: 1px solid var(--rule); border-radius: .55em; background: var(--card); overflow: hidden; }
+.work-bar-fill { height: 100%; border-radius: inherit; background: var(--strong); }
+.work-head { display: flex; align-items: baseline; justify-content: space-between; }
+.work-head .eyebrow { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.work-change { color: var(--accent); background: transparent; font-size: .7em; line-height: 1.4; min-height: 0; padding: .6em .4em; margin: -.6em -.4em -.6em .4em; text-decoration: underline; white-space: nowrap; flex-shrink: 0; }
+.work-change:active { color: var(--accent); background: transparent; }
 .work-bar-labels { color: var(--muted); display: flex; justify-content: space-between; font-size: .7em; line-height: 1.3; margin-top: .3em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .work-worked { padding: 0 .5em; }
 .work-active { display: flex; align-items: center; margin-top: auto; padding-top: .45em; }
@@ -194,6 +199,13 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px dashe
 .break-panel .break-caption { display: block; font-size: 1.6em; }
 .break-welcome { padding: 1.6em 2em 1.4em; }
 .break-panel .break-welcome .break-caption { line-height: 1.4; }
+/* Issue #39: the start time picker under the welcome text. */
+.start-picker { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 1.1em; }
+.start-picker-label { color: var(--muted); margin-right: .8em; }
+.start-picker-fields { display: inline-flex; align-items: center; }
+.start-picker select { min-height: 2.7em; min-width: 4.2em; padding: .4em .5em; font-variant-numeric: tabular-nums; }
+.start-picker-colon { color: var(--accent); font-weight: 600; margin: 0 .35em; }
+.break-welcome .break-actions { margin-top: 1.2em; }
 .settings-panel a { color: var(--accent); font-size: .7em; margin-left: 1em; }
 .compact .dashboard { padding: 1.4em 1.6em; }
 .compact .clock-panel { padding-right: 1.2em; }

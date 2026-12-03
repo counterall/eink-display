@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { readStored, writeStored } from './model';
-import { breakDue, nextBreakAt, normalizeBreakState, pendingDueAt, shouldNotifyBreak } from './breaks';
+import { breakAnchor, breakDue, nextBreakAt, normalizeBreakState, pendingDueAt, shouldNotifyBreak } from './breaks';
 import { notificationPermission, pageInView, showBreakNotification } from './notifications';
 
 export const BREAK_KEY = 'kindle-break-v1';
@@ -77,8 +77,11 @@ export default function useBreakReminder(enabled, startedAt, now, notification =
     endsAt: running ? state.endsAt : null,
     duration: running ? state.duration : null,
     openNow: () => setForced(true),
-    // Closing any reminder window (including the "new day" one) restarts the hour.
+    // Closing a reminder window restarts the hour.
     dismiss: close,
+    // Work started (or its start was changed) at `startMs` (issue #39): the next reminder is the
+    // next whole hour counted from that start, never one already past.
+    restartFrom: (startMs) => { const current = Date.now(); setNowMs(current); setForced(false); setState((old) => ({ ...old, closedAt: breakAnchor(startMs, current) })); },
     start: (minutes) => { const startedAtMs = Date.now(); setNowMs(startedAtMs); setForced(false); setState((old) => ({ ...old, endsAt: startedAtMs + minutes * 60000, duration: minutes })); },
   };
 }
