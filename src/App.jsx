@@ -18,7 +18,7 @@ import Settings from './Settings';
 import BreakDialog from './BreakDialog';
 import useBreakReminder from './useBreakReminder';
 import useClosingPill from './useClosingPill';
-import { clampStart, normalizeWorkState } from './workday';
+import { clampStart, normalizeWorkState, workActive } from './workday';
 
 export const SETTINGS_KEY = 'kindle-settings-v1';
 export const WORK_KEY = 'kindle-work-v1';
@@ -114,8 +114,12 @@ export default function App() {
   const openStartDialog = (change) => { const clicked = new Date(); setNow(clicked); setStartDialog({ change, initial: change ? work.startedAt : clicked.getTime() }); };
   const breakReminder = useBreakReminder(settings.breakReminder, work.startedAt, now, { enabled: settings.breakNotification, title: pick(BREAK_TEXT, settings.language).notification });
   // The range is checked again here: the dialog may have stayed open while the clock moved on.
+  // A "Change start" dialog left open until the session is over must not revive it.
+  const changeExpired = startDialog !== null && startDialog.change && !workActive(work.startedAt, now.getTime());
+  useEffect(() => { if (changeExpired) setStartDialog(null); }, [changeExpired]);
   const confirmStart = (picked) => {
     const confirmed = new Date();
+    if (startDialog.change && !workActive(work.startedAt, confirmed.getTime())) { setNow(confirmed); setStartDialog(null); return; }
     const startedAt = clampStart(primary, picked, confirmed.getTime());
     setNow(confirmed);
     setWork({ startedAt });

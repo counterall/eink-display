@@ -60,7 +60,7 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px dashe
 .work-bar-fill { height: 100%; border-radius: inherit; background: var(--strong); }
 .work-head { display: flex; align-items: baseline; justify-content: space-between; }
 .work-head .eyebrow { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.work-change { color: var(--accent); background: transparent; font-size: .7em; line-height: 1.4; min-height: 0; padding: 0; margin-left: .8em; text-decoration: underline; white-space: nowrap; flex-shrink: 0; }
+.work-change { color: var(--accent); background: transparent; font-size: .7em; line-height: 1.4; min-height: 0; padding: .6em .4em; margin: -.6em -.4em -.6em .4em; text-decoration: underline; white-space: nowrap; flex-shrink: 0; }
 .work-change:active { color: var(--accent); background: transparent; }
 .work-bar-labels { color: var(--muted); display: flex; justify-content: space-between; font-size: .7em; line-height: 1.3; margin-top: .3em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .work-worked { padding: 0 .5em; }
