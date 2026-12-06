@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-05T06:26:38.483Z",
+  "generatedAt": "2026-12-06T06:27:07.075Z",
   "repositories": [
     {
       "rank": 1,
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32120,
+      "dailyStars": 499
+    },
+    {
+      "rank": 2,
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24541,
+      "dailyStars": 81
+    },
+    {
+      "rank": 3,
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81318,
+      "dailyStars": 181
+    },
+    {
+      "rank": 4,
       "owner": "mattpocock",
       "name": "skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 339764,
-      "dailyStars": 694
+      "stars": 340672,
+      "dailyStars": 1125
     },
     {
-      "rank": 2,
+      "rank": 5,
       "owner": "bitcoin",
       "name": "bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 91109,
-      "dailyStars": 49
-    },
-    {
-      "rank": 3,
-      "owner": "thesysdev",
-      "name": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 17425,
-      "dailyStars": 231
-    },
-    {
-      "rank": 4,
-      "owner": "andrewyng",
-      "name": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 20520,
-      "dailyStars": 297
-    },
-    {
-      "rank": 5,
-      "owner": "Universidade-Livre",
-      "name": "ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": null,
-      "stars": 21355,
-      "dailyStars": 59
+      "stars": 91365,
+      "dailyStars": 307
     }
   ]
 }
