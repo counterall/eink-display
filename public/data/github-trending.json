@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-06T06:27:07.075Z",
+  "generatedAt": "2026-12-07T06:38:19.716Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,28 +11,28 @@
       "url": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2051,
-      "weeklyStars": 864
+      "stars": 2158,
+      "weeklyStars": 949
     },
     {
       "rank": 2,
-      "owner": "p-e-w",
-      "name": "heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 45755,
-      "weeklyStars": 2158
-    },
-    {
-      "rank": 3,
       "owner": "VoltAgent",
       "name": "awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 135092,
-      "weeklyStars": 4625
+      "stars": 136089,
+      "weeklyStars": 5939
+    },
+    {
+      "rank": 3,
+      "owner": "p-e-w",
+      "name": "heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46120,
+      "weeklyStars": 2057
     },
     {
       "rank": 4,
@@ -41,8 +41,8 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81150,
-      "weeklyStars": 4425
+      "stars": 81576,
+      "weeklyStars": 4233
     },
     {
       "rank": 5,
@@ -51,8 +51,8 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 22416,
-      "weeklyStars": 4478
+      "stars": 22792,
+      "weeklyStars": 4162
     }
   ]
 }

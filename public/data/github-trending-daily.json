@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-06T06:27:07.075Z",
+  "generatedAt": "2026-12-07T06:38:19.716Z",
   "repositories": [
     {
       "rank": 1,
-      "owner": "Infisical",
-      "name": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 32120,
-      "dailyStars": 499
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 54720,
+      "dailyStars": 1170
     },
     {
       "rank": 2,
-      "owner": "jundot",
-      "name": "omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "stars": 24541,
-      "dailyStars": 81
-    },
-    {
-      "rank": 3,
-      "owner": "unslothai",
-      "name": "unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars": 81318,
-      "dailyStars": 181
-    },
-    {
-      "rank": 4,
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 340672,
-      "dailyStars": 1125
-    },
-    {
-      "rank": 5,
       "owner": "bitcoin",
       "name": "bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 91365,
-      "dailyStars": 307
+      "stars": 91845,
+      "dailyStars": 276
+    },
+    {
+      "rank": 3,
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 21583,
+      "dailyStars": 427
+    },
+    {
+      "rank": 4,
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24836,
+      "dailyStars": 306
+    },
+    {
+      "rank": 5,
+      "owner": "jesdga95",
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3589,
+      "dailyStars": 304
     }
   ]
 }
