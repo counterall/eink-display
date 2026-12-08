@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-07T06:38:19.716Z",
+  "generatedAt": "2026-12-08T06:28:41.046Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2158,
-      "weeklyStars": 949
+      "stars": 2252,
+      "weeklyStars": 1039
     },
     {
       "rank": 2,
@@ -21,38 +21,38 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 136089,
-      "weeklyStars": 5939
+      "stars": 137002,
+      "weeklyStars": 6680
     },
     {
       "rank": 3,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 20905,
+      "weeklyStars": 4419
+    },
+    {
+      "rank": 4,
+      "owner": "stablyai",
+      "name": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 164312,
+      "weeklyStars": 15894
+    },
+    {
+      "rank": 5,
       "owner": "p-e-w",
       "name": "heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46120,
-      "weeklyStars": 2057
-    },
-    {
-      "rank": 4,
-      "owner": "mvanhorn",
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 81576,
-      "weeklyStars": 4233
-    },
-    {
-      "rank": 5,
-      "owner": "zhouxiaoka",
-      "name": "autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22792,
-      "weeklyStars": 4162
+      "stars": 46309,
+      "weeklyStars": 2245
     }
   ]
 }
