@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-08T06:28:41.046Z",
+  "generatedAt": "2026-12-09T06:34:37.126Z",
   "repositories": [
     {
       "rank": 1,
-      "owner": "anthropics",
-      "name": "formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "stars": 2252,
-      "weeklyStars": 1039
-    },
-    {
-      "rank": 2,
       "owner": "VoltAgent",
       "name": "awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 137002,
-      "weeklyStars": 6680
+      "stars": 137713,
+      "weeklyStars": 7273
+    },
+    {
+      "rank": 2,
+      "owner": "anthropics",
+      "name": "formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars": 2332,
+      "weeklyStars": 804
     },
     {
       "rank": 3,
-      "owner": "thesysdev",
-      "name": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 20905,
-      "weeklyStars": 4419
-    },
-    {
-      "rank": 4,
-      "owner": "stablyai",
-      "name": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 164312,
-      "weeklyStars": 15894
-    },
-    {
-      "rank": 5,
       "owner": "p-e-w",
       "name": "heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46309,
-      "weeklyStars": 2245
+      "stars": 46479,
+      "weeklyStars": 1942
+    },
+    {
+      "rank": 4,
+      "owner": "jesdga95",
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4732,
+      "weeklyStars": 1879
+    },
+    {
+      "rank": 5,
+      "owner": "stablyai",
+      "name": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 167403,
+      "weeklyStars": 17137
     }
   ]
 }

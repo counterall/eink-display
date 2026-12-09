@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-08T06:28:41.046Z",
+  "generatedAt": "2026-12-09T06:34:37.126Z",
   "repositories": [
     {
       "rank": 1,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 62396,
+      "dailyStars": 398
+    },
+    {
+      "rank": 2,
+      "owner": "helm",
+      "name": "helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30781,
+      "dailyStars": 23
+    },
+    {
+      "rank": 3,
       "owner": "RinDig",
       "name": "icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": 9226,
-      "dailyStars": 1293
-    },
-    {
-      "rank": 2,
-      "owner": "Niko1221",
-      "name": "Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": 56699,
-      "dailyStars": 2852
-    },
-    {
-      "rank": 3,
-      "owner": "bitcoin",
-      "name": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 92128,
-      "dailyStars": 573
+      "stars": 10214,
+      "dailyStars": 1709
     },
     {
       "rank": 4,
-      "owner": "thesysdev",
-      "name": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
-      "stars": 20905,
-      "dailyStars": 1306
+      "stars": 83517,
+      "dailyStars": 129
     },
     {
       "rank": 5,
-      "owner": "Infisical",
-      "name": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 33183,
-      "dailyStars": 582
+      "owner": "prettier",
+      "name": "prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "stars": 52755,
+      "dailyStars": 19
     }
   ]
 }
