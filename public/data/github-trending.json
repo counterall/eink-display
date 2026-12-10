@@ -2,37 +2,37 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-09T06:34:37.126Z",
+  "generatedAt": "2026-12-10T06:35:15.279Z",
   "repositories": [
     {
       "rank": 1,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 22187,
+      "weeklyStars": 6157
+    },
+    {
+      "rank": 2,
       "owner": "VoltAgent",
       "name": "awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 137713,
-      "weeklyStars": 7273
-    },
-    {
-      "rank": 2,
-      "owner": "anthropics",
-      "name": "formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "stars": 2332,
-      "weeklyStars": 804
+      "stars": 138309,
+      "weeklyStars": 7360
     },
     {
       "rank": 3,
-      "owner": "p-e-w",
-      "name": "heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 46479,
-      "weeklyStars": 1942
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 15265,
+      "weeklyStars": 4609
     },
     {
       "rank": 4,
@@ -41,18 +41,18 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 4732,
-      "weeklyStars": 1879
+      "stars": 5267,
+      "weeklyStars": 2308
     },
     {
       "rank": 5,
-      "owner": "stablyai",
-      "name": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 167403,
-      "weeklyStars": 17137
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 22659,
+      "weeklyStars": 2660
     }
   ]
 }
