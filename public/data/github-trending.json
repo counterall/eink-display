@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-10T06:35:15.279Z",
+  "generatedAt": "2026-12-11T06:34:09.352Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,48 +11,48 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22187,
-      "weeklyStars": 6157
+      "stars": 22528,
+      "weeklyStars": 5893
     },
     {
       "rank": 2,
-      "owner": "VoltAgent",
-      "name": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 138309,
-      "weeklyStars": 7360
-    },
-    {
-      "rank": 3,
       "owner": "magnitudedev",
       "name": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 15265,
-      "weeklyStars": 4609
+      "stars": 16821,
+      "weeklyStars": 6347
     },
     {
-      "rank": 4,
+      "rank": 3,
       "owner": "jesdga95",
       "name": "basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5267,
-      "weeklyStars": 2308
+      "stars": 5779,
+      "weeklyStars": 2859
     },
     {
-      "rank": 5,
+      "rank": 4,
       "owner": "andrewyng",
       "name": "openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 22659,
-      "weeklyStars": 2660
+      "stars": 22967,
+      "weeklyStars": 2909
+    },
+    {
+      "rank": 5,
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 138840,
+      "weeklyStars": 6790
     }
   ]
 }
