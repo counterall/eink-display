@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-11T06:34:09.352Z",
+  "generatedAt": "2026-12-12T06:31:26.392Z",
   "repositories": [
     {
       "rank": 1,
-      "owner": "thesysdev",
-      "name": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 22528,
-      "weeklyStars": 5893
-    },
-    {
-      "rank": 2,
       "owner": "magnitudedev",
       "name": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 16821,
-      "weeklyStars": 6347
+      "stars": 17767,
+      "weeklyStars": 7587
     },
     {
-      "rank": 3,
+      "rank": 2,
       "owner": "jesdga95",
       "name": "basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5779,
-      "weeklyStars": 2859
+      "stars": 6197,
+      "weeklyStars": 3232
+    },
+    {
+      "rank": 3,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 22859,
+      "weeklyStars": 5928
     },
     {
       "rank": 4,
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 60887,
+      "weeklyStars": 9831
+    },
+    {
+      "rank": 5,
       "owner": "andrewyng",
       "name": "openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 22967,
-      "weeklyStars": 2909
-    },
-    {
-      "rank": 5,
-      "owner": "VoltAgent",
-      "name": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 138840,
-      "weeklyStars": 6790
+      "stars": 23234,
+      "weeklyStars": 2919
     }
   ]
 }
