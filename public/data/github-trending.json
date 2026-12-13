@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-12T06:31:26.392Z",
+  "generatedAt": "2026-12-13T06:31:23.351Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 17767,
-      "weeklyStars": 7587
+      "stars": 18535,
+      "weeklyStars": 8325
     },
     {
       "rank": 2,
@@ -21,38 +21,38 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6197,
-      "weeklyStars": 3232
+      "stars": 6517,
+      "weeklyStars": 3362
     },
     {
       "rank": 3,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 11328,
+      "weeklyStars": 3784
+    },
+    {
+      "rank": 4,
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24086,
+      "weeklyStars": 4248
+    },
+    {
+      "rank": 5,
       "owner": "thesysdev",
       "name": "openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22859,
-      "weeklyStars": 5928
-    },
-    {
-      "rank": 4,
-      "owner": "Niko1221",
-      "name": "Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": 60887,
-      "weeklyStars": 9831
-    },
-    {
-      "rank": 5,
-      "owner": "andrewyng",
-      "name": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 23234,
-      "weeklyStars": 2919
+      "stars": 23204,
+      "weeklyStars": 5302
     }
   ]
 }
