@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-20T06:24:36.661Z",
+  "generatedAt": "2026-12-21T06:33:25.661Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,48 +11,48 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 3217,
-      "dailyStars": 351
+      "stars": 4764,
+      "dailyStars": 1240
     },
     {
       "rank": 2,
-      "owner": "Leonxlnx",
-      "name": "cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 5613,
-      "dailyStars": 1319
-    },
-    {
-      "rank": 3,
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 52287,
-      "dailyStars": 91
-    },
-    {
-      "rank": 4,
       "owner": "HiveForensics-AI",
       "name": "knolo-core",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
-      "stars": 531,
-      "dailyStars": 21
+      "stars": 957,
+      "dailyStars": 327
+    },
+    {
+      "rank": 3,
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 7422,
+      "dailyStars": 1369
+    },
+    {
+      "rank": 4,
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": 23504,
+      "dailyStars": 57
     },
     {
       "rank": 5,
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 353232,
-      "dailyStars": 1170
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23193,
+      "dailyStars": 180
     }
   ]
 }
