@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-21T06:33:25.661Z",
+  "generatedAt": "2026-12-22T06:27:24.466Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,48 +11,48 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 21256,
-      "weeklyStars": 9491
+      "stars": 22071,
+      "weeklyStars": 8514
     },
     {
       "rank": 2,
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 9363,
+      "weeklyStars": 6203
+    },
+    {
+      "rank": 3,
       "owner": "openai",
       "name": "plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12500,
-      "weeklyStars": 3746
+      "stars": 12662,
+      "weeklyStars": 3891
     },
     {
-      "rank": 3,
+      "rank": 4,
       "owner": "shanraisshan",
       "name": "claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74542,
-      "weeklyStars": 4495
+      "stars": 74914,
+      "weeklyStars": 4857
     },
     {
-      "rank": 4,
+      "rank": 5,
       "owner": "twobirdsfly",
       "name": "Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 22058,
-      "weeklyStars": 10070
-    },
-    {
-      "rank": 5,
-      "owner": "Ray-lea",
-      "name": "Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": 29813,
-      "weeklyStars": 11319
+      "stars": 23901,
+      "weeklyStars": 9060
     }
   ]
 }
