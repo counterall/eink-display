@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-23T06:27:02.597Z",
+  "generatedAt": "2026-12-24T06:26:41.376Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 10763,
-      "weeklyStars": 8028
+      "stars": 11835,
+      "weeklyStars": 9219
     },
     {
       "rank": 2,
@@ -21,8 +21,8 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12839,
-      "weeklyStars": 3920
+      "stars": 12983,
+      "weeklyStars": 3459
     },
     {
       "rank": 3,
@@ -31,28 +31,28 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75250,
-      "weeklyStars": 5211
+      "stars": 75513,
+      "weeklyStars": 4733
     },
     {
       "rank": 4,
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 22775,
-      "weeklyStars": 7614
-    },
-    {
-      "rank": 5,
       "owner": "deepseek-ai",
       "name": "3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12272,
-      "weeklyStars": 1383
+      "stars": 12603,
+      "weeklyStars": 1847
+    },
+    {
+      "rank": 5,
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13854,
+      "weeklyStars": 3416
     }
   ]
 }
