@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-24T06:26:41.376Z",
+  "generatedAt": "2026-12-25T06:27:09.200Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,47 +11,47 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 11835,
-      "weeklyStars": 9219
+      "stars": 12486,
+      "weeklyStars": 9476
     },
     {
       "rank": 2,
-      "owner": "openai",
-      "name": "plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12983,
-      "weeklyStars": 3459
-    },
-    {
-      "rank": 3,
-      "owner": "shanraisshan",
-      "name": "claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 75513,
-      "weeklyStars": 4733
-    },
-    {
-      "rank": 4,
       "owner": "deepseek-ai",
       "name": "3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12603,
-      "weeklyStars": 1847
+      "stars": 12733,
+      "weeklyStars": 2094
     },
     {
-      "rank": 5,
+      "rank": 3,
       "owner": "fastrepl",
       "name": "anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 13854,
+      "stars": 14292,
+      "weeklyStars": 3757
+    },
+    {
+      "rank": 4,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75740,
+      "weeklyStars": 3798
+    },
+    {
+      "rank": 5,
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10432,
       "weeklyStars": 3416
     }
   ]
