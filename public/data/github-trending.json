@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-25T06:27:09.200Z",
+  "generatedAt": "2026-12-26T06:25:14.396Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 12486,
-      "weeklyStars": 9476
+      "stars": 13127,
+      "weeklyStars": 9306
     },
     {
       "rank": 2,
@@ -21,38 +21,38 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12733,
-      "weeklyStars": 2094
+      "stars": 12826,
+      "weeklyStars": 2137
     },
     {
       "rank": 3,
-      "owner": "fastrepl",
-      "name": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 14292,
-      "weeklyStars": 3757
-    },
-    {
-      "rank": 4,
-      "owner": "shanraisshan",
-      "name": "claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 75740,
-      "weeklyStars": 3798
-    },
-    {
-      "rank": 5,
       "owner": "kalil0321",
       "name": "reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 10432,
-      "weeklyStars": 3416
+      "stars": 11842,
+      "weeklyStars": 4978
+    },
+    {
+      "rank": 4,
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14518,
+      "weeklyStars": 4169
+    },
+    {
+      "rank": 5,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75954,
+      "weeklyStars": 2788
     }
   ]
 }

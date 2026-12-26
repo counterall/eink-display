@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-25T06:27:09.200Z",
+  "generatedAt": "2026-12-26T06:25:14.396Z",
   "repositories": [
     {
       "rank": 1,
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 170542,
-      "dailyStars": 1251
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 78300,
+      "dailyStars": 2375
     },
     {
       "rank": 2,
@@ -21,38 +21,38 @@
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 9599,
-      "dailyStars": 560
+      "stars": 10328,
+      "dailyStars": 870
     },
     {
       "rank": 3,
-      "owner": "google",
-      "name": "skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "stars": 27549,
-      "dailyStars": 267
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61360,
+      "dailyStars": 469
     },
     {
       "rank": 4,
-      "owner": "NVIDIA",
-      "name": "NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "owner": "mlflow",
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 12539,
-      "dailyStars": 1669
+      "stars": 30395,
+      "dailyStars": 69
     },
     {
       "rank": 5,
-      "owner": "earendil-works",
-      "name": "pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "language": "TypeScript",
-      "stars": 129519,
-      "dailyStars": 422
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 172025,
+      "dailyStars": 1962
     }
   ]
 }
