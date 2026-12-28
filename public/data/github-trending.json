@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-27T06:24:51.597Z",
+  "generatedAt": "2026-12-28T06:35:40.699Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,48 +11,48 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 10272,
-      "weeklyStars": 7764
+      "stars": 10757,
+      "weeklyStars": 6797
     },
     {
       "rank": 2,
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6310,
+      "weeklyStars": 3707
+    },
+    {
+      "rank": 3,
       "owner": "Leonxlnx",
       "name": "cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 13868,
-      "weeklyStars": 8807
-    },
-    {
-      "rank": 3,
-      "owner": "kalil0321",
-      "name": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 13234,
-      "weeklyStars": 6164
+      "stars": 14673,
+      "weeklyStars": 8024
     },
     {
       "rank": 4,
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 21611,
+      "weeklyStars": 4365
+    },
+    {
+      "rank": 5,
       "owner": "deepseek-ai",
       "name": "3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12906,
-      "weeklyStars": 2021
-    },
-    {
-      "rank": 5,
-      "owner": "fastrepl",
-      "name": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 14720,
-      "weeklyStars": 3827
+      "stars": 12992,
+      "weeklyStars": 2004
     }
   ]
 }
