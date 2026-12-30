@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=daily",
   "period": "daily",
-  "generatedAt": "2026-12-29T06:27:10.307Z",
+  "generatedAt": "2026-12-30T06:27:20.390Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,48 +11,48 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 11421,
-      "dailyStars": 1492
+      "stars": 13657,
+      "dailyStars": 2086
     },
     {
       "rank": 2,
-      "owner": "Thysrael",
-      "name": "Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "stars": 22977,
-      "dailyStars": 1853
-    },
-    {
-      "rank": 3,
-      "owner": "thisnick",
-      "name": "agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "stars": 4217,
-      "dailyStars": 841
-    },
-    {
-      "rank": 4,
       "owner": "BitterSecurity",
       "name": "Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 28742,
-      "dailyStars": 1546
+      "stars": 30830,
+      "dailyStars": 2508
+    },
+    {
+      "rank": 3,
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 24101,
+      "dailyStars": 1197
+    },
+    {
+      "rank": 4,
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 5449,
+      "dailyStars": 1877
     },
     {
       "rank": 5,
-      "owner": "NVIDIA",
-      "name": "warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "language": "Python",
-      "stars": 8823,
-      "dailyStars": 680
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 8237,
+      "dailyStars": 295
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-29T06:27:10.307Z",
+  "generatedAt": "2026-12-30T06:27:20.390Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,18 +11,18 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 22978,
-      "weeklyStars": 6163
+      "stars": 24101,
+      "weeklyStars": 7285
     },
     {
       "rank": 2,
-      "owner": "google",
-      "name": "GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": 11163,
-      "weeklyStars": 5340
+      "stars": 14634,
+      "weeklyStars": 7007
     },
     {
       "rank": 3,
@@ -31,28 +31,28 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 14873,
-      "weeklyStars": 7825
+      "stars": 15572,
+      "weeklyStars": 8120
     },
     {
       "rank": 4,
-      "owner": "Leonxlnx",
-      "name": "cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 15358,
-      "weeklyStars": 6968
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 13657,
+      "weeklyStars": 5225
     },
     {
       "rank": 5,
-      "owner": "deepseek-ai",
-      "name": "3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars": 13064,
-      "weeklyStars": 1672
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 103313,
+      "weeklyStars": 2906
     }
   ]
 }
