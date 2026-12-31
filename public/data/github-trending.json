@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-30T06:27:20.390Z",
+  "generatedAt": "2026-12-31T06:28:20.298Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,18 +11,18 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24101,
-      "weeklyStars": 7285
+      "stars": 24692,
+      "weeklyStars": 8288
     },
     {
       "rank": 2,
-      "owner": "NVIDIA",
-      "name": "NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 14634,
-      "weeklyStars": 7007
+      "stars": 15119,
+      "weeklyStars": 7338
     },
     {
       "rank": 3,
@@ -31,28 +31,28 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 15572,
-      "weeklyStars": 8120
+      "stars": 16254,
+      "weeklyStars": 7506
     },
     {
       "rank": 4,
-      "owner": "0x0funky",
-      "name": "agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": 13657,
-      "weeklyStars": 5225
+      "stars": 15053,
+      "weeklyStars": 4788
     },
     {
       "rank": 5,
-      "owner": "hacksider",
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 103313,
-      "weeklyStars": 2906
+      "stars": 176841,
+      "weeklyStars": 8594
     }
   ]
 }
