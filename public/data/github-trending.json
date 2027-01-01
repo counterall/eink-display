@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2026-12-31T06:28:20.298Z",
+  "generatedAt": "2027-01-01T06:28:03.674Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24692,
-      "weeklyStars": 8288
+      "stars": 25046,
+      "weeklyStars": 8402
     },
     {
       "rank": 2,
@@ -21,8 +21,8 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 15119,
-      "weeklyStars": 7338
+      "stars": 16158,
+      "weeklyStars": 8531
     },
     {
       "rank": 3,
@@ -31,28 +31,28 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 16254,
-      "weeklyStars": 7506
+      "stars": 17526,
+      "weeklyStars": 7424
     },
     {
       "rank": 4,
-      "owner": "NVIDIA",
-      "name": "NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 15053,
-      "weeklyStars": 4788
+      "stars": 90741,
+      "weeklyStars": 4706
     },
     {
       "rank": 5,
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 176841,
-      "weeklyStars": 8594
+      "stars": 131863,
+      "weeklyStars": 8475
     }
   ]
 }
