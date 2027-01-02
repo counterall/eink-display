@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "source": "https://github.com/trending?since=weekly",
   "period": "weekly",
-  "generatedAt": "2027-01-01T06:28:03.674Z",
+  "generatedAt": "2027-01-02T13:38:15.844Z",
   "repositories": [
     {
       "rank": 1,
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "stars": 16993,
+      "weeklyStars": 9273
+    },
+    {
+      "rank": 2,
       "owner": "Thysrael",
       "name": "Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 25046,
-      "weeklyStars": 8402
-    },
-    {
-      "rank": 2,
-      "owner": "0x0funky",
-      "name": "agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "stars": 16158,
-      "weeklyStars": 8531
+      "stars": 25431,
+      "weeklyStars": 7767
     },
     {
       "rank": 3,
-      "owner": "kalil0321",
-      "name": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 17526,
-      "weeklyStars": 7424
-    },
-    {
-      "rank": 4,
       "owner": "opendatalab",
       "name": "MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 90741,
-      "weeklyStars": 4706
+      "stars": 91163,
+      "weeklyStars": 5320
+    },
+    {
+      "rank": 4,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 34819,
+      "weeklyStars": 9949
     },
     {
       "rank": 5,
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 131863,
-      "weeklyStars": 8475
+      "stars": 18815,
+      "weeklyStars": 7012
     }
   ]
 }
